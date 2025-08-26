@@ -16,7 +16,7 @@ WAVES=1
 
 VERILOG_SOURCES=$(PROJECT_ROOT)/cores/*/hdl/*.sv \
 
-PYTHONPATH=$(PROJECT_ROOT)/tests/cores/$(TARGET) \
+#PYTHONPATH=$(PROJECT_ROOT)/cores/$(TARGET)/sim/utils \
 
 CORENUM?=0
 

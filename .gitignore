@@ -1,3 +1,14 @@
 cores/*/_*
 cores/*/syn/_*
 _*/
+
+cores/*/sim/cocotb/sim_build/*
+cores/*/sim/cocotb/*.fst
+cores/*/sim/cocotb/*.yml
+cores/*/sim/cocotb/*.xml
+cores/*/sim/cocotb/*.vcd
+cores/*/sim/uvm/sim_build/*
+cores/*/sim/uvm/*.fst
+cores/*/sim/uvm/*.yml
+cores/*/sim/uvm/*.xml
+cores/*/sim/uvm/*.vcd

@@ -5,6 +5,8 @@ module aes_core #(
     input logic rst_ni,
     input logic [127:0] data_in,
     input logic [127:0] key_in,
+    input logic start_i, // UVM stuff
+    output logic done_o, // UVM stuff
     output logic [127:0] data_out
 );
 
@@ -13,6 +15,8 @@ module aes_core #(
     logic [127:0] shiftrows_out;
     logic [31:0] mixcolumns_out [0:3];
     logic [127:0] addkey_out;
+
+    assign done_o = start_i; // single cycle, combinational
 
     generate
         if (CORENUM == 0) begin
