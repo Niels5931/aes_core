@@ -12,3 +12,4 @@ cores/*/sim/uvm/*.fst
 cores/*/sim/uvm/*.yml
 cores/*/sim/uvm/*.xml
 cores/*/sim/uvm/*.vcd
+external/*
